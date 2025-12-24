@@ -1,0 +1,96 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "What will be the value of B in the given tree?<br><img width='50%' src='./assests/images/2.png'>",
+    "options": ["B = 5", "B = 10", "B = 20", "B = 25"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "What is the prime factorisation of 12?",
+    "options": ["2 × 6", "2 × 3", "2 × 2 × 3", "2 × 3 × 3"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "What will be the value of B in the given tree?<br><img width='50%' src='./assests/images/3.png'>",
+    "options": ["B = 2", "B = 3", "B = 5", "B = 7"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which of the following is the prime factorisation of 56 , where the numbers are written using exponents?",
+    "options": ["2<sup>7</sup> × 3", "2<sup>2</sup> × 7<sup>3</sup>", "2<sup>2</sup> × 7<sup>2</sup>", "2<sup>3</sup> × 7"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Which of the following is the prime factorisation of 42 , where the numbers are written using exponents?",
+    "options": ["2 × 3<sup>2</sup> × 7", "2<sup>2</sup> × 3 × 7", "2 × 3 × 7", "2<sup>3</sup> × 7"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "The prime factors of a number are 2, 3, and 5. Which of the following could be the number?",
+    "options": ["20", "25", "30", "45"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "The sum of the prime factors of a number is 12. The number is between 30 and 40. What is the number?",
+    "options": ["33", "35", "38", "39"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "What will be the missing value?<br><img width='50%' src='./assests/images/1.png'>",
+    "options": ["3", "6", "15", "30"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9",
+    "question": "GCF of 45 and 75 is ___ ?",
+    "options": ["3", "5", "15", "25"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "How many common prime factors do the numbers 45 and 75 have?",
+    "options": ["1", "2", "3", "0"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "What are the values of a, b, and c?<br><img width='45%' src='./assests/images/4.png'>",
+    "options": [
+      "a = 30, b = 15, c = 5",
+      "a = 30, b = 10, c = 5",
+      "a = 24, b = 12, c = 6",
+      "a = 20, b = 10, c = 5"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "What are the values of a, b, c, and d?<br><img width='45%' src='./assests/images/5.png'>",
+    "options": [
+      "a=26, b=24, c=8, d=4",
+      "a=48, b=16, c=12, d=5",
+      "a=48, b=24, c=8, d=5",
+      "a=36, b=18, c=6, d=3"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Find the HCF of 72, 108 and 180.",
+    "options": ["36", "24", "18", "12"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "What is the HCF of 84, 126 and 210?",
+    "options": ["7", "14", "21", "42"],
+    "correct": 3
+  }
+]
